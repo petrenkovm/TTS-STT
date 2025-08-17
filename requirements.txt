@@ -1,0 +1,7 @@
+TTS==0.22.0
+openai-whisper==20230918
+torch==2.2.0
+pandas==1.5.3
+jiwer==3.0.3
+phonemizer==3.2.1
+torchlibrosa==0.1.0
